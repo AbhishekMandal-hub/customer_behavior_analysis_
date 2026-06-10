@@ -1,9 +1,5 @@
 # customer_behavior_analysis_
 
-Here is a **professional README.md** you can use for your **Data Analytics Project** (GitHub or portfolio). You can copy and paste it into your repository.
-
----
-
 # Data Analytics Project: End-to-End Data Analysis
 
 ##  Project Overview
